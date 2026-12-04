@@ -1,4 +1,4 @@
-{% set version = "2.0.0" %}
+{% set version = "2.0.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/predictmeans_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/predictmeans/predictmeans_{{ version }}.tar.gz
-  sha256: 20480c5ce863e4ccd181c787f829cf8f893bae751fdc2893e5a1fd2628d7389e
+  sha256: 9578e45be9f49d1d5f73138068d37bd3b8c9be73c62d0376ea0dfd0fd9de48ab
 
 build:
   number: 0
