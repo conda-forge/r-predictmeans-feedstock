@@ -3,7 +3,7 @@
 
 package:
   name: r-predictmeans
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b29e669d9ae05d416af6189e81e1eb5b59860d7f60a7c2c0eb140b0c19c1a2d6
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
